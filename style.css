@@ -10,7 +10,7 @@ img{display:block;max-width:100%}
 .nav a:hover,.text-link:hover{color:#c4a879}
 .nav-contact{border:1px solid #625744;padding:10px 17px}
 .nav-contact span,.button span,.text-link span{margin-left:12px;color:#c4a879}
-.menu-toggle{display:none;background:none;border:0;color:#f2eee6;font-size:24px}
+.menu-toggle{display:none;background:none;border:0;color:#f2eee6;font-size:24px;cursor:pointer}
 .section{padding:100px 10vw}
 .hero{min-height:650px;display:grid;grid-template-columns:1.1fr .9fr;gap:5vw;align-items:center;position:relative;padding-top:85px;padding-bottom:115px}
 .eyebrow{font-size:10px;letter-spacing:2px;color:#bba47b;font-weight:700}
@@ -64,34 +64,41 @@ img{display:block;max-width:100%}
 .contact-section{text-align:center;background:#171714;padding-top:120px;padding-bottom:120px}
 .contact-section h2{margin:20px 0}
 .contact-text{color:#aaa49a;font-size:13px;margin:20px 0 30px}
-.email-address{color:#999287;font-size:11px;margin-top:20px}
+.email-address{display:block;width:max-content;max-width:100%;margin:25px auto 18px;color:#f2eee6;font-size:clamp(14px,2vw,18px);letter-spacing:.3px;border-bottom:1px solid #c4a879;padding-bottom:7px;overflow-wrap:anywhere}
+.instagram-link{display:inline-block;margin-top:10px}
 footer{padding:25px 7vw;display:flex;align-items:center;justify-content:space-between;border-top:1px solid #ffffff18;color:#8f897f;font-size:10px}
 footer .brand{color:#f2eee6}
 footer>a:last-child{letter-spacing:1px;font-size:9px}
 @media(max-width:760px){
-.site-header{height:70px;padding:0 6vw}
-.menu-toggle{display:block}
-.nav{display:none;position:absolute;top:69px;left:0;right:0;background:#171714;padding:25px 7vw;flex-direction:column;align-items:flex-start;gap:22px;border-bottom:1px solid #ffffff22}
-.nav.open{display:flex}
-.section{padding:75px 7vw}
-.hero{display:flex;flex-direction:column;align-items:stretch;min-height:auto;padding-top:65px;padding-bottom:100px}
-.hero h1{font-size:48px}
-.hero-photo-wrap{width:min(100%,360px);align-self:center;margin-top:30px}
-.hero-bottom{left:7vw;right:7vw;font-size:8px}
-.section-heading{display:block}
-.section-note{margin-top:20px}
-.project-heading{display:block}
-.project-heading .text-link,.work-label{display:inline-block;margin-top:18px}
-.cake-gallery,.two-up,.three-up,.carousel-gallery{grid-template-columns:1fr}
-.image-gallery img{aspect-ratio:16/9}
-.carousel-gallery img{aspect-ratio:4/5;max-height:520px}
-.about-section{grid-template-columns:1fr;gap:10px}
-.about-mark{font-size:65px;margin:10px 0 25px}
-.service{grid-template-columns:28px 1fr 18px;gap:12px}
-.service p{grid-column:2;grid-row:2}
-.service>b{grid-column:3;grid-row:1}
-.steps{grid-template-columns:1fr 1fr;gap:25px}
-.contact-section h2{font-size:42px}
-footer{padding:22px 7vw;gap:15px;flex-wrap:wrap}
-footer p{order:3;width:100%;margin:0}
+ .site-header{height:70px;padding:0 6vw}
+ .menu-toggle{display:block}
+ .nav{display:none;position:absolute;top:69px;left:0;right:0;background:#171714;padding:25px 7vw;flex-direction:column;align-items:flex-start;gap:22px;border-bottom:1px solid #ffffff22}
+ .nav.open{display:flex}
+ .section{padding:75px 7vw}
+ .hero{display:flex;flex-direction:column;align-items:stretch;min-height:auto;padding-top:65px;padding-bottom:100px}
+ .hero h1{font-size:clamp(38px,10vw,48px)}
+ .hero-photo-wrap{width:min(100%,360px);align-self:center;margin-top:30px}
+ .hero-bottom{left:7vw;right:7vw;font-size:8px}
+ .section-heading{display:block}
+ .section-note{margin-top:20px}
+ .project-heading{display:block}
+ .project-heading .text-link,.work-label{display:inline-block;margin-top:18px}
+ .cake-gallery,.two-up,.three-up,.carousel-gallery{grid-template-columns:1fr}
+ .image-gallery img{aspect-ratio:16/9}
+ .carousel-gallery img{aspect-ratio:4/5;max-height:520px}
+ .about-section{grid-template-columns:1fr;gap:10px}
+ .about-mark{font-size:65px;margin:10px 0 25px}
+ .service{grid-template-columns:28px 1fr 18px;gap:12px}
+ .service p{grid-column:2;grid-row:2}
+ .service>b{grid-column:3;grid-row:1}
+ .steps{grid-template-columns:1fr 1fr;gap:25px}
+ .contact-section h2{font-size:clamp(34px,9vw,42px)}
+ footer{padding:22px 7vw;gap:15px;flex-wrap:wrap}
+ footer p{order:3;width:100%;margin:0}
+}
+@media(max-width:420px){
+ .hero-actions{align-items:flex-start;gap:18px}
+ .steps{grid-template-columns:1fr}
+ .project-heading h3{font-size:26px}
+ .hero-bottom{letter-spacing:1px}
 }
